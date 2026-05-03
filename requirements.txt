@@ -1,0 +1,15 @@
+# Veri İşleme ve Manipülasyon
+numpy>=1.23.5
+pandas>=1.5.3
+
+# Görselleştirme
+matplotlib>=3.7.1
+seaborn>=0.12.2
+
+# Makine Öğrenmesi ve İstatistik
+scikit-learn>=1.2.2
+scipy>=1.10.1
+
+# Notebook ve Arayüz (Opsiyonel ama önerilir)
+ipykernel
+jupyterlab
