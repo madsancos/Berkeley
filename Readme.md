@@ -1,4 +1,13 @@
 # 🏗️ Berkeley Image Restoration Project
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white" alt="Keras" />
+  <img src="https://img.shields.io/badge/U--Net_Architecture-00599C?style=for-the-badge&logo=blueprint&logoColor=white" alt="U-Net" />
+  <img src="https://img.shields.io/badge/Computer_Vision-5D3FD3?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision" />
+  <img src="https://img.shields.io/badge/Gradio-FFBB00?style=for-the-badge&logo=huggingface&logoColor=black" alt="Gradio" />
+  <img src="https://img.shields.io/badge/Dataset-Berkeley-orange?style=for-the-badge&logo=database&logoColor=white" alt="Berkeley Dataset" />
+</p>
 
 Bu proje, Berkeley veri seti üzerinde derin öğrenme tekniklerini kullanarak görüntü restorasyonu, renklendirme ve iyileştirme çalışmalarını kapsamaktadır. 
 
