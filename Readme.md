@@ -48,7 +48,7 @@ Modeli dışarıdan gelen resimlerle test etmek için:
 Yirmi yıl boyunca fiziksel yapılar inşa ettikten sonra, şimdi veri yığınları arasında dijital mimariler kuruyorum.
 
 ## 👨‍💻 Serdar ÖNAL
-**İnşaat Mühendisi & Yapay Zeka Geliştiricisi | 2026**
+**Kıdemli İnşaat Mühendisi & Yapay Zeka Geliştiricisi | 2026**
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/serdarönal1981)
