@@ -5,6 +5,8 @@ Bu proje, Berkeley veri seti üzerinde derin öğrenme tekniklerini kullanarak g
 ## 🚀 Proje Özeti
 Şantiyemizde farklı mimari yaklaşımları bir araya getirerek, az veriyle (200 adet 224x224 görsel) maksimum görsel kaliteyi hedefledik. Proje kapsamında Streamlit üzerinden canlı bir tahmin arayüzü de geliştirilmiştir.
 
+### [Canlı Uygulama](https://huggingface.co/spaces/sancos/Berkeley)
+
 ## 🛠️ Teknik Envanter
 * **Dil:** Python 3.x
 * **Kütüphaneler:** TensorFlow, Keras, Streamlit, OpenCV, Matplotlib
